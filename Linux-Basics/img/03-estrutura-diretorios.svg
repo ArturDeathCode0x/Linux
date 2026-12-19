@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#0d1117"/>
+  <rect x="36" y="36" width="1128" height="558" rx="18" fill="#161b22" stroke="#30363d" stroke-width="2"/>
+  <text x="72" y="92" fill="#58a6ff" font-family="monospace" font-size="22" font-weight="bold">MÓDULO 03 // FILESYSTEM HIERARCHY STANDARD (FHS)</text>
+  <text x="72" y="142" fill="#f0f6fc" font-family="sans-serif" font-size="40" font-weight="bold">Hierarquia de Diretórios no Linux (/)</text>
+
+  <rect x="540" y="175" width="120" height="48" rx="10" fill="#238636" stroke="#3fb950" stroke-width="2"/>
+  <text x="600" y="207" text-anchor="middle" fill="#ffffff" font-family="monospace" font-size="26" font-weight="bold">/ (root)</text>
+
+  <line x1="600" y1="223" x2="600" y2="255" stroke="#58a6ff" stroke-width="2"/>
+  <line x1="150" y1="255" x2="1050" y2="255" stroke="#58a6ff" stroke-width="2"/>
+
+  <!-- 6 colunas -->
+  <g font-family="monospace">
+    <line x1="150" y1="255" x2="150" y2="280" stroke="#58a6ff" stroke-width="2"/>
+    <rect x="72" y="280" width="156" height="215" rx="10" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+    <text x="150" y="315" text-anchor="middle" fill="#58a6ff" font-size="22" font-weight="bold">/bin</text>
+    <text x="150" y="350" text-anchor="middle" fill="#c9d1d9" font-family="sans-serif" font-size="16">Binários e</text>
+    <text x="150" y="374" text-anchor="middle" fill="#c9d1d9" font-family="sans-serif" font-size="16">comandos</text>
+    <text x="150" y="398" text-anchor="middle" fill="#c9d1d9" font-family="sans-serif" font-size="16">essenciais</text>
+    <text x="150" y="438" text-anchor="middle" fill="#8b949e" font-size="14">(ls, cp, bash)</text>
+
+    <line x1="330" y1="255" x2="330" y2="280" stroke="#58a6ff" stroke-width="2"/>
+    <rect x="252" y="280" width="156" height="215" rx="10" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+    <text x="330" y="315" text-anchor="middle" fill="#f78166" font-size="22" font-weight="bold">/etc</text>
+    <text x="330" y="350" text-anchor="middle" fill="#c9d1d9" font-family="sans-serif" font-size="16">Arquivos de</text>
+    <text x="330" y="374" text-anchor="middle" fill="#c9d1d9" font-family="sans-serif" font-size="16">configuração</text>
+    <text x="330" y="398" text-anchor="middle" fill="#c9d1d9" font-family="sans-serif" font-size="16">global</text>
+    <text x="330" y="438" text-anchor="middle" fill="#8b949e" font-size="14">(passwd, fstab)</text>
+
+    <line x1="510" y1="255" x2="510" y2="280" stroke="#58a6ff" stroke-width="2"/>
+    <rect x="432" y="280" width="156" height="215" rx="10" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+    <text x="510" y="315" text-anchor="middle" fill="#3fb950" font-size="22" font-weight="bold">/home</text>
+    <text x="510" y="350" text-anchor="middle" fill="#c9d1d9" font-family="sans-serif" font-size="16">Diretórios</text>
+    <text x="510" y="374" text-anchor="middle" fill="#c9d1d9" font-family="sans-serif" font-size="16">pessoais dos</text>
+    <text x="510" y="398" text-anchor="middle" fill="#c9d1d9" font-family="sans-serif" font-size="16">usuários</text>
+    <text x="510" y="438" text-anchor="middle" fill="#8b949e" font-size="14">(~/Documents)</text>
+
+    <line x1="690" y1="255" x2="690" y2="280" stroke="#58a6ff" stroke-width="2"/>
+    <rect x="612" y="280" width="156" height="215" rx="10" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+    <text x="690" y="315" text-anchor="middle" fill="#d2a8ff" font-size="22" font-weight="bold">/var</text>
+    <text x="690" y="350" text-anchor="middle" fill="#c9d1d9" font-family="sans-serif" font-size="16">Dados variáveis,</text>
+    <text x="690" y="374" text-anchor="middle" fill="#c9d1d9" font-family="sans-serif" font-size="16">logs, filas e</text>
+    <text x="690" y="398" text-anchor="middle" fill="#c9d1d9" font-family="sans-serif" font-size="16">caches</text>
+    <text x="690" y="438" text-anchor="middle" fill="#8b949e" font-size="14">(/var/log)</text>
+
+    <line x1="870" y1="255" x2="870" y2="280" stroke="#58a6ff" stroke-width="2"/>
+    <rect x="792" y="280" width="156" height="215" rx="10" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+    <text x="870" y="315" text-anchor="middle" fill="#ffa657" font-size="22" font-weight="bold">/boot</text>
+    <text x="870" y="350" text-anchor="middle" fill="#c9d1d9" font-family="sans-serif" font-size="16">Kernel vmlinuz,</text>
+    <text x="870" y="374" text-anchor="middle" fill="#c9d1d9" font-family="sans-serif" font-size="16">initramfs e</text>
+    <text x="870" y="398" text-anchor="middle" fill="#c9d1d9" font-family="sans-serif" font-size="16">bootloader</text>
+    <text x="870" y="438" text-anchor="middle" fill="#8b949e" font-size="14">(GRUB / EFI)</text>
+
+    <line x1="1050" y1="255" x2="1050" y2="280" stroke="#58a6ff" stroke-width="2"/>
+    <rect x="972" y="280" width="156" height="215" rx="10" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+    <text x="1050" y="315" text-anchor="middle" fill="#ff7b72" font-size="22" font-weight="bold">/root</text>
+    <text x="1050" y="350" text-anchor="middle" fill="#c9d1d9" font-family="sans-serif" font-size="16">Home exclusiva</text>
+    <text x="1050" y="374" text-anchor="middle" fill="#c9d1d9" font-family="sans-serif" font-size="16">do superusuário</text>
+    <text x="1050" y="398" text-anchor="middle" fill="#c9d1d9" font-family="sans-serif" font-size="16">(UID 0)</text>
+    <text x="1050" y="438" text-anchor="middle" fill="#8b949e" font-size="14">(isolada de /home)</text>
+  </g>
+
+  <text x="72" y="558" fill="#8b949e" font-family="monospace" font-size="18">github.com/deathcode0x  •  Boas práticas: scripts locais em ~/.local/bin ou /usr/local/bin</text>
+</svg>

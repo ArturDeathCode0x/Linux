@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#161b22"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect x="36" y="36" width="1128" height="558" rx="18" fill="#161b22" stroke="#30363d" stroke-width="2"/>
+  <text x="72" y="92" fill="#58a6ff" font-family="monospace" font-size="22" font-weight="bold">MÓDULO 01 // ARQUITETURA DO SISTEMA OPERACIONAL</text>
+  <text x="72" y="142" fill="#f0f6fc" font-family="sans-serif" font-size="40" font-weight="bold">Kernel Linux vs. Distribuições (Distros)</text>
+
+  <!-- Diagrama de camadas -->
+  <rect x="72" y="185" width="540" height="72" rx="10" fill="#1f6feb" fill-opacity="0.2" stroke="#58a6ff" stroke-width="2"/>
+  <text x="342" y="218" text-anchor="middle" fill="#f0f6fc" font-family="sans-serif" font-size="22" font-weight="bold">Espaço do Usuário (User Space)</text>
+  <text x="342" y="244" text-anchor="middle" fill="#8b949e" font-family="monospace" font-size="16">Shell (Bash) • Pacman/APT • Systemd • Apps</text>
+
+  <text x="342" y="282" text-anchor="middle" fill="#58a6ff" font-family="monospace" font-size="18">▲ Chamadas de Sistema (Syscalls) ▼</text>
+
+  <rect x="72" y="296" width="540" height="88" rx="10" fill="#238636" fill-opacity="0.25" stroke="#3fb950" stroke-width="2.5"/>
+  <text x="342" y="334" text-anchor="middle" fill="#3fb950" font-family="sans-serif" font-size="24" font-weight="bold">KERNEL LINUX (Ring 0 / Kernel Space)</text>
+  <text x="342" y="364" text-anchor="middle" fill="#c9d1d9" font-family="monospace" font-size="16">CPU • Memória RAM • Drivers • Rede • Arquivos</text>
+
+  <text x="342" y="410" text-anchor="middle" fill="#8b949e" font-family="monospace" font-size="18">▲ Abstração de Dispositivos ▼</text>
+
+  <rect x="72" y="424" width="540" height="72" rx="10" fill="#21262d" stroke="#8b949e" stroke-width="2"/>
+  <text x="342" y="458" text-anchor="middle" fill="#f0f6fc" font-family="sans-serif" font-size="22" font-weight="bold">Hardware Físico</text>
+  <text x="342" y="484" text-anchor="middle" fill="#8b949e" font-family="monospace" font-size="16">Processador • Discos NVMe/SSD • Placas de Rede</text>
+
+  <!-- Coluna direita: Distros -->
+  <rect x="650" y="185" width="478" height="311" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+  <text x="680" y="226" fill="#79c0ff" font-family="monospace" font-size="20" font-weight="bold">DISTRIBUIÇÃO = KERNEL + FERRAMENTAS</text>
+  <text x="680" y="268" fill="#58a6ff" font-family="monospace" font-size="19" font-weight="bold">▸ Arch Linux:</text>
+  <text x="698" y="294" fill="#c9d1d9" font-family="sans-serif" font-size="17">Rolling release, minimalismo e controle total.</text>
+  <text x="680" y="334" fill="#3fb950" font-family="monospace" font-size="19" font-weight="bold">▸ Debian / Ubuntu:</text>
+  <text x="698" y="360" fill="#c9d1d9" font-family="sans-serif" font-size="17">Estabilidade em servidores e ecossistema amplo.</text>
+  <text x="680" y="400" fill="#f78166" font-family="monospace" font-size="19" font-weight="bold">▸ Kali Linux:</text>
+  <text x="698" y="426" fill="#c9d1d9" font-family="sans-serif" font-size="17">Base Debian + suíte de Pentest e Forense.</text>
+  <text x="680" y="468" fill="#8b949e" font-family="monospace" font-size="15">* Todas compartilham o mesmo núcleo: Linux.</text>
+
+  <text x="72" y="558" fill="#8b949e" font-family="monospace" font-size="18">github.com/deathcode0x  •  LinuxBasic Educational Repository</text>
+</svg>

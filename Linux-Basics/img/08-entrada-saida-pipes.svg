@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#0d1117"/>
+  <rect x="36" y="36" width="1128" height="558" rx="18" fill="#161b22" stroke="#30363d" stroke-width="2"/>
+  <text x="72" y="92" fill="#58a6ff" font-family="monospace" font-size="22" font-weight="bold">MÓDULO 08 // DESCRITORES DE ARQUIVO E COMPOSIÇÃO UNIX</text>
+  <text x="72" y="142" fill="#f0f6fc" font-family="sans-serif" font-size="40" font-weight="bold">Fluxos Padrão (stdin/stdout/stderr), Pipes e Filtros</text>
+
+  <!-- Fluxo visual -->
+  <rect x="72" y="188" width="230" height="120" rx="12" fill="#0d1117" stroke="#58a6ff" stroke-width="2"/>
+  <text x="187" y="230" text-anchor="middle" fill="#58a6ff" font-family="monospace" font-size="22" font-weight="bold">stdin (FD 0)</text>
+  <text x="187" y="264" text-anchor="middle" fill="#c9d1d9" font-family="sans-serif" font-size="17">Entrada Padrão</text>
+  <text x="187" y="288" text-anchor="middle" fill="#8b949e" font-family="monospace" font-size="15">(Teclado / Arquivo)</text>
+
+  <text x="342" y="255" text-anchor="middle" fill="#3fb950" font-family="monospace" font-size="30" font-weight="bold">──▶</text>
+
+  <rect x="382" y="188" width="320" height="120" rx="12" fill="#1f6feb" fill-opacity="0.2" stroke="#79c0ff" stroke-width="2.5"/>
+  <text x="542" y="235" text-anchor="middle" fill="#f0f6fc" font-family="monospace" font-size="24" font-weight="bold">PROCESSO / FILTRO</text>
+  <text x="542" y="268" text-anchor="middle" fill="#c9d1d9" font-family="monospace" font-size="17">grep • find • awk • sed</text>
+
+  <text x="742" y="225" text-anchor="middle" fill="#3fb950" font-family="monospace" font-size="26" font-weight="bold">──▶</text>
+  <text x="742" y="285" text-anchor="middle" fill="#ff7b72" font-family="monospace" font-size="26" font-weight="bold">──▶</text>
+
+  <rect x="782" y="175" width="346" height="65" rx="10" fill="#0d1117" stroke="#3fb950" stroke-width="2"/>
+  <text x="955" y="205" text-anchor="middle" fill="#3fb950" font-family="monospace" font-size="19" font-weight="bold">stdout (FD 1) — Saída Normal</text>
+  <text x="955" y="227" text-anchor="middle" fill="#8b949e" font-family="monospace" font-size="15">&gt; (sobrescreve)  |  &gt;&gt; (anexa)</text>
+
+  <rect x="782" y="255" width="346" height="65" rx="10" fill="#0d1117" stroke="#ff7b72" stroke-width="2"/>
+  <text x="955" y="285" text-anchor="middle" fill="#ff7b72" font-family="monospace" font-size="19" font-weight="bold">stderr (FD 2) — Erros</text>
+  <text x="955" y="307" text-anchor="middle" fill="#8b949e" font-family="monospace" font-size="15">2&gt; erro.log  |  2&gt;&amp;1 (une ao stdout)</text>
+
+  <!-- Exemplos práticos -->
+  <rect x="72" y="345" width="1056" height="150" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+  <text x="100" y="384" fill="#d2a8ff" font-family="monospace" font-size="20" font-weight="bold">EXEMPLOS PRÁTICOS DE PIPELINE E REDIRECIONAMENTO:</text>
+  <text x="100" y="422" fill="#3fb950" font-family="monospace" font-size="19">$ grep -i "error" /var/log/syslog &gt; erros.txt</text>
+  <text x="640" y="422" fill="#8b949e" font-family="sans-serif" font-size="17">Filtra erros e salva em arquivo</text>
+  <text x="100" y="462" fill="#79c0ff" font-family="monospace" font-size="19">$ comando 2&gt;&amp;1 | tee execucao.log</text>
+  <text x="640" y="462" fill="#8b949e" font-family="sans-serif" font-size="17">Exibe no terminal e grava stdout+stderr</text>
+
+  <text x="72" y="558" fill="#8b949e" font-family="monospace" font-size="18">github.com/deathcode0x  •  Filosofia Unix: ferramentas pequenas conectadas via pipe (|)</text>
+</svg>

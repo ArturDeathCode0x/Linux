@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#0d1117"/>
+  <rect x="36" y="36" width="1128" height="558" rx="18" fill="#161b22" stroke="#30363d" stroke-width="2"/>
+  <text x="72" y="92" fill="#58a6ff" font-family="monospace" font-size="22" font-weight="bold">MÓDULO 06 // GERENCIAMENTO DE PACOTES NO ARCH LINUX</text>
+  <text x="72" y="142" fill="#f0f6fc" font-family="sans-serif" font-size="40" font-weight="bold">Pacman, Repositórios Oficiais e Ecossistema AUR</text>
+
+  <rect x="72" y="185" width="540" height="310" rx="12" fill="#0d1117" stroke="#58a6ff" stroke-width="2"/>
+  <text x="100" y="226" fill="#58a6ff" font-family="monospace" font-size="22" font-weight="bold">COMANDOS ESSENCIAIS DO PACMAN</text>
+
+  <text x="100" y="274" fill="#3fb950" font-family="monospace" font-size="21" font-weight="bold">$ sudo pacman -Syu</text>
+  <text x="118" y="300" fill="#c9d1d9" font-family="sans-serif" font-size="17">Sincroniza repositórios e atualiza todo o sistema.</text>
+
+  <text x="100" y="346" fill="#79c0ff" font-family="monospace" font-size="21" font-weight="bold">$ sudo pacman -S &lt;pacote&gt;</text>
+  <text x="118" y="372" fill="#c9d1d9" font-family="sans-serif" font-size="17">Instala pacote binário e resolve dependências.</text>
+
+  <text x="100" y="418" fill="#ff7b72" font-family="monospace" font-size="21" font-weight="bold">$ sudo pacman -Rns &lt;pacote&gt;</text>
+  <text x="118" y="444" fill="#c9d1d9" font-family="sans-serif" font-size="17">Remove pacote, configs e dependências órfãs.</text>
+
+  <rect x="642" y="185" width="486" height="310" rx="12" fill="#0d1117" stroke="#ffa657" stroke-width="2"/>
+  <text x="670" y="226" fill="#ffa657" font-family="monospace" font-size="22" font-weight="bold">BOAS PRÁTICAS E SEGURANÇA (AUR)</text>
+
+  <text x="670" y="274" fill="#f0f6fc" font-family="sans-serif" font-size="19" font-weight="bold">1. Evite Atualizações Parciais (pacman -Sy pkg):</text>
+  <text x="670" y="300" fill="#c9d1d9" font-family="sans-serif" font-size="17">Em distros rolling release, atualizar só uma lib</text>
+  <text x="670" y="324" fill="#c9d1d9" font-family="sans-serif" font-size="17">pode quebrar binários ligados à versão anterior.</text>
+
+  <text x="670" y="374" fill="#f0f6fc" font-family="sans-serif" font-size="19" font-weight="bold">2. Auditoria de PKGBUILD no AUR:</text>
+  <text x="670" y="400" fill="#c9d1d9" font-family="sans-serif" font-size="17">O AUR contém receitas da comunidade; sempre</text>
+  <text x="670" y="424" fill="#c9d1d9" font-family="sans-serif" font-size="17">inspecione o PKGBUILD antes de compilar (makepkg).</text>
+
+  <text x="72" y="558" fill="#8b949e" font-family="monospace" font-size="18">github.com/deathcode0x  •  Repositórios oficiais: core, extra, multilib</text>
+</svg>

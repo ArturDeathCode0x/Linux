@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#0d1117"/>
+  <rect x="36" y="36" width="1128" height="558" rx="18" fill="#161b22" stroke="#30363d" stroke-width="2"/>
+  <text x="72" y="92" fill="#58a6ff" font-family="monospace" font-size="22" font-weight="bold">MÓDULO 07 // INTERPRETADOR DE COMANDOS E AMBIENTE</text>
+  <text x="72" y="142" fill="#f0f6fc" font-family="sans-serif" font-size="40" font-weight="bold">Shell, GNU Bash, Variáveis de Ambiente e PATH</text>
+
+  <rect x="72" y="185" width="510" height="310" rx="12" fill="#0d1117" stroke="#3fb950" stroke-width="2"/>
+  <text x="100" y="226" fill="#3fb950" font-family="monospace" font-size="22" font-weight="bold">SHELL vs. BASH</text>
+  <text x="100" y="270" fill="#c9d1d9" font-family="sans-serif" font-size="18">• Shell é a interface que traduz comandos do usuário</text>
+  <text x="116" y="296" fill="#c9d1d9" font-family="sans-serif" font-size="18">para chamadas ao Kernel (ex.: sh, bash, zsh, fish).</text>
+  <text x="100" y="340" fill="#c9d1d9" font-family="sans-serif" font-size="18">• Bash (Bourne Again Shell) é o padrão de scripting</text>
+  <text x="116" y="366" fill="#c9d1d9" font-family="sans-serif" font-size="18">e automação na maioria dos sistemas Linux.</text>
+  <text x="100" y="416" fill="#79c0ff" font-family="monospace" font-size="18">~/.bashrc → carregado em shells interativos</text>
+  <text x="100" y="446" fill="#79c0ff" font-family="monospace" font-size="18">~/.bash_profile → carregado no login</text>
+
+  <rect x="612" y="185" width="516" height="310" rx="12" fill="#0d1117" stroke="#58a6ff" stroke-width="2"/>
+  <text x="640" y="226" fill="#58a6ff" font-family="monospace" font-size="22" font-weight="bold">ESCOPO DE VARIÁVEIS E $PATH</text>
+  <text x="640" y="272" fill="#ffa657" font-family="monospace" font-size="19">VAR="valor"         # Variável local (shell atual)</text>
+  <text x="640" y="306" fill="#3fb950" font-family="monospace" font-size="19">export VAR="valor"  # Herdada por processos filhos</text>
+  <text x="640" y="356" fill="#f0f6fc" font-family="sans-serif" font-size="18" font-weight="bold">Como o Bash encontra comandos ($PATH):</text>
+  <text x="640" y="388" fill="#c9d1d9" font-family="monospace" font-size="16">/usr/local/bin:/usr/bin:/bin:~/.local/bin</text>
+  <text x="640" y="424" fill="#c9d1d9" font-family="sans-serif" font-size="17">O shell busca o executável da esquerda para a</text>
+  <text x="640" y="448" fill="#c9d1d9" font-family="sans-serif" font-size="17">direita nos diretórios listados em $PATH.</text>
+
+  <text x="72" y="558" fill="#8b949e" font-family="monospace" font-size="18">github.com/deathcode0x  •  Use printf para saída formatada previsível em scripts</text>
+</svg>

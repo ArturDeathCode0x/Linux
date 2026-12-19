@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#0d1117"/>
+  <rect x="36" y="36" width="1128" height="558" rx="18" fill="#161b22" stroke="#30363d" stroke-width="2"/>
+  <text x="72" y="92" fill="#58a6ff" font-family="monospace" font-size="22" font-weight="bold">MÓDULO 09 // IDENTIDADE, AUTENTICAÇÃO E PRIVILÉGIOS</text>
+  <text x="72" y="142" fill="#f0f6fc" font-family="sans-serif" font-size="40" font-weight="bold">Usuários (UID), Grupos (GID), Shadow e Princípio PoLP</text>
+
+  <rect x="72" y="185" width="540" height="310" rx="12" fill="#0d1117" stroke="#f78166" stroke-width="2"/>
+  <text x="100" y="226" fill="#f78166" font-family="monospace" font-size="22" font-weight="bold">ARQUIVOS CRÍTICOS DE IDENTIDADE</text>
+
+  <text x="100" y="272" fill="#58a6ff" font-family="monospace" font-size="20" font-weight="bold">/etc/passwd (Leitura pública - 644)</text>
+  <text x="118" y="298" fill="#c9d1d9" font-family="sans-serif" font-size="17">Mapeia username, UID, GID, diretório home e shell.</text>
+
+  <text x="100" y="346" fill="#ff7b72" font-family="monospace" font-size="20" font-weight="bold">/etc/shadow (Acesso restrito - 640/000)</text>
+  <text x="118" y="372" fill="#c9d1d9" font-family="sans-serif" font-size="17">Armazena hashes criptográficos de senha e expiração.</text>
+
+  <text x="100" y="420" fill="#3fb950" font-family="monospace" font-size="20" font-weight="bold">/etc/group (Leitura pública - 644)</text>
+  <text x="118" y="446" fill="#c9d1d9" font-family="sans-serif" font-size="17">Define os grupos do sistema, GIDs e seus membros.</text>
+
+  <rect x="642" y="185" width="486" height="310" rx="12" fill="#0d1117" stroke="#3fb950" stroke-width="2"/>
+  <text x="670" y="226" fill="#3fb950" font-family="monospace" font-size="22" font-weight="bold">ELEVAÇÃO E MENOR PRIVILÉGIO</text>
+
+  <text x="670" y="274" fill="#f0f6fc" font-family="monospace" font-size="19" font-weight="bold">• UID 0 = root (Superusuário)</text>
+  <text x="670" y="302" fill="#c9d1d9" font-family="sans-serif" font-size="17">UIDs &gt;= 1000 correspondem a usuários comuns.</text>
+
+  <text x="670" y="348" fill="#79c0ff" font-family="monospace" font-size="19" font-weight="bold">• sudo vs. su:</text>
+  <text x="670" y="376" fill="#c9d1d9" font-family="sans-serif" font-size="17">sudo executa comandos pontuais com auditoria</text>
+  <text x="670" y="400" fill="#c9d1d9" font-family="sans-serif" font-size="17">em log (/etc/sudoers), reduzindo superfície de risco.</text>
+
+  <text x="670" y="448" fill="#ffa657" font-family="monospace" font-size="17">useradd -m -G dev user  |  chown :dev /projeto</text>
+
+  <text x="72" y="558" fill="#8b949e" font-family="monospace" font-size="18">github.com/deathcode0x  •  Princípio do Menor Privilégio (PoLP) aplicado à administração</text>
+</svg>

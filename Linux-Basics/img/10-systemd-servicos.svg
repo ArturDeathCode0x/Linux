@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#0d1117"/>
+  <rect x="36" y="36" width="1128" height="558" rx="18" fill="#161b22" stroke="#30363d" stroke-width="2"/>
+  <text x="72" y="92" fill="#58a6ff" font-family="monospace" font-size="22" font-weight="bold">MÓDULO 10 // INICIALIZAÇÃO, DAEMONS E OBSERVABILIDADE</text>
+  <text x="72" y="142" fill="#f0f6fc" font-family="sans-serif" font-size="40" font-weight="bold">Systemd, Gerenciamento de Serviços e Logs (journalctl)</text>
+
+  <rect x="72" y="185" width="560" height="310" rx="12" fill="#0d1117" stroke="#58a6ff" stroke-width="2"/>
+  <text x="100" y="226" fill="#58a6ff" font-family="monospace" font-size="22" font-weight="bold">CONTROLE DE UNITS COM SYSTEMCTL</text>
+
+  <text x="100" y="272" fill="#3fb950" font-family="monospace" font-size="19" font-weight="bold">systemctl status sshd</text>
+  <text x="380" y="272" fill="#c9d1d9" font-family="sans-serif" font-size="17">→ Estado, PID e logs recentes</text>
+
+  <text x="100" y="316" fill="#79c0ff" font-family="monospace" font-size="19" font-weight="bold">systemctl start | stop</text>
+  <text x="380" y="316" fill="#c9d1d9" font-family="sans-serif" font-size="17">→ Inicia ou para agora</text>
+
+  <text x="100" y="360" fill="#d2a8ff" font-family="monospace" font-size="19" font-weight="bold">systemctl restart | reload</text>
+  <text x="380" y="360" fill="#c9d1d9" font-family="sans-serif" font-size="17">→ Reinicia ou recarrega conf</text>
+
+  <text x="100" y="404" fill="#ffa657" font-family="monospace" font-size="19" font-weight="bold">systemctl enable --now</text>
+  <text x="380" y="404" fill="#c9d1d9" font-family="sans-serif" font-size="17">→ Ativa no boot + inicia já</text>
+
+  <text x="100" y="454" fill="#8b949e" font-family="monospace" font-size="16">Units em /etc/systemd/system/ e /usr/lib/systemd/system/</text>
+
+  <rect x="662" y="185" width="466" height="310" rx="12" fill="#0d1117" stroke="#d2a8ff" stroke-width="2"/>
+  <text x="690" y="226" fill="#d2a8ff" font-family="monospace" font-size="22" font-weight="bold">AUDITORIA COM JOURNALCTL</text>
+
+  <text x="690" y="276" fill="#3fb950" font-family="monospace" font-size="19" font-weight="bold">$ journalctl -u sshd -f</text>
+  <text x="690" y="304" fill="#c9d1d9" font-family="sans-serif" font-size="17">Monitora logs do serviço SSH em tempo real.</text>
+
+  <text x="690" y="354" fill="#79c0ff" font-family="monospace" font-size="19" font-weight="bold">$ journalctl -p err -b</text>
+  <text x="690" y="382" fill="#c9d1d9" font-family="sans-serif" font-size="17">Filtra apenas erros críticos desde o último boot.</text>
+
+  <text x="690" y="436" fill="#ffa657" font-family="monospace" font-size="18">systemctl --failed  → lista units com falha</text>
+
+  <text x="72" y="558" fill="#8b949e" font-family="monospace" font-size="18">github.com/deathcode0x  •  Boot: UEFI/BIOS → Bootloader → Kernel → initramfs → systemd</text>
+</svg>
