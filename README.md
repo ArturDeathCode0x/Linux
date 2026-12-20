@@ -1,7 +1,7 @@
 # Linux na Prática
 
 <p align="center">
-  <img src="linux.gif" alt="Linux na Prática" width="400">
+  <img src="linux.gif" alt="Linux na Prática" width="300">
 </p>
 
 <p align="center">
