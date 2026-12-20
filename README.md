@@ -1,7 +1,7 @@
-<h1 align="center">🐧 Linux na Prática</h1>
+<h1 align="center">Linux na Prática</h1>
 
 <p align="center">
-  <img src="linux.gif" alt="Descrição da imagem" width="600">
+  <img src="linux.gif" alt="Descrição da imagem" width="400">
 </p>
 
 <p align="center">
